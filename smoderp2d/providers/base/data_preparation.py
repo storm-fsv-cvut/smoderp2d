@@ -683,7 +683,7 @@ class PrepareDataGISBase(PrepareDataBase):
                 self.soilveg_fields['s'], [0,1])
 
         self._check_parameter_value(GridGlobals.rr, GridGlobals.rc, 'X',
-                self.soilveg_fields['nsheet'], [1,200])
+                self.soilveg_fields['nsheet'], [0.0001,2])
         self._check_parameter_value(GridGlobals.rr, GridGlobals.rc, 'Y',
                 self.soilveg_fields['y'], [0.01,1])
         # check the critical tension and velocity
